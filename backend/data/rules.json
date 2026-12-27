@@ -1,0 +1,54 @@
+{
+  "version": "1.0.0",
+  "effective_note": "Check the 2026 amendment to the MSMED Act before relying on this prototype.",
+  "rules": [
+    {
+      "id": "supplier-size",
+      "summary": "The supplier must be a micro or small enterprise for this route.",
+      "source_url": "https://www.dcmsme.gov.in/msmed2006.pdf",
+      "section": "Sections 2(e), 15 and 17"
+    },
+    {
+      "id": "trader-exclusion",
+      "summary": "Retail and wholesale traders are not eligible for this delayed-payment route.",
+      "source_url": "https://www.dcmsme.gov.in/msmed2006.pdf",
+      "section": "Section 8"
+    },
+    {
+      "id": "udyam-prerequisite",
+      "summary": "Udyam registration is a prerequisite for this route.",
+      "source_url": "https://udyamregistration.gov.in/docs/OM_regarding_inclusion_of_Traders02072021.pdf",
+      "section": "Office Memorandum dated 2 July 2021"
+    },
+    {
+      "id": "registration-after-supply",
+      "summary": "A registration date after the supply date requires official clarification.",
+      "source_url": "https://www.dcmsme.gov.in/msmed2006.pdf",
+      "section": "Sections 2(n), 8 and 15; interpretation requires clarification"
+    },
+    {
+      "id": "payment-period",
+      "summary": "Written payment terms apply, capped at 45 days from acceptance; without written terms, payment is due within 15 days from acceptance.",
+      "source_url": "https://www.dcmsme.gov.in/msmed2006.pdf",
+      "section": "Section 15"
+    },
+    {
+      "id": "interest",
+      "summary": "Interest is compound with monthly rests at three times the RBI bank rate, beginning the day after the due date.",
+      "source_url": "https://www.dcmsme.gov.in/msmed2006.pdf",
+      "section": "Section 16"
+    },
+    {
+      "id": "dispute",
+      "summary": "A dispute about goods, dates or amounts must be escalated rather than resolved automatically.",
+      "source_url": "https://www.dcmsme.gov.in/msmed2006.pdf",
+      "section": "Sections 15 and 18; factual dispute requires clarification"
+    },
+    {
+      "id": "evidence",
+      "summary": "An invoice and proof of delivery are needed to mark the mock claim draft complete.",
+      "source_url": "https://www.dcmsme.gov.in/msmed2006.pdf",
+      "section": "Sections 15 and 18; evidence checklist for this prototype"
+    }
+  ]
+}

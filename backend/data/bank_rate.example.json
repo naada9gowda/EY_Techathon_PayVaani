@@ -1,0 +1,6 @@
+{
+  "annual_rate_percent": null,
+  "as_of": null,
+  "source_url": null,
+  "note": "Intentionally unset. Populate only with a verified RBI bank rate, date and official source URL."
+}
